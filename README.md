@@ -63,63 +63,63 @@ The global **Earned Wage Access (EWA) & Electronic Wage Payments** market is est
 
 ## 💻 Open-Source GitHub Projects
 
-*(Sorted descending by GitHub star count)*
+*(Sorted descending by GitHub Stars_Count)*
 
-- **[Metabase](https://github.com/metabase/metabase)** <a href="https://github.com/metabase/metabase/stargazers"><img src="https://img.shields.io/github/stars/metabase/metabase?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Metabase](https://github.com/metabase/metabase)** <a href="https://github.com/metabase/metabase/stargazers"><img src="https://img.shields.io/github/stars/metabase/metabase?style=social&color=white" alt="GitHub_Stars"/></a>  
   User-friendly open-source BI and analytics workspace enabling finance and payroll ops teams to audit disbursement batches, paycard loads, and ledger reconciliation exceptions.
 
-- **[Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch)** <a href="https://github.com/juspay/hyperswitch/stargazers"><img src="https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch)** <a href="https://github.com/juspay/hyperswitch/stargazers"><img src="https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white" alt="GitHub_Stars"/></a>  
   Fast, modular open-source payments switch written in Rust providing unified payout APIs, instant bank/push-to-card/UPI routing, and multi-processor reconciliation.
 
-- **[Temporal](https://github.com/temporalio/temporal)** <a href="https://github.com/temporalio/temporal/stargazers"><img src="https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Temporal](https://github.com/temporalio/temporal)** <a href="https://github.com/temporalio/temporal/stargazers"><img src="https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white" alt="GitHub_Stars"/></a>  
   Durable execution workflow engine widely used in fintech to guarantee idempotent, exactly-once electronic wage disbursements and multi-day payroll settlement sagas.
 
-- **[Ory Hydra](https://github.com/ory/hydra)** <a href="https://github.com/ory/hydra/stargazers"><img src="https://img.shields.io/github/stars/ory/hydra/stargazers?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Ory Hydra](https://github.com/ory/hydra)** <a href="https://github.com/ory/hydra/stargazers"><img src="https://img.shields.io/github/stars/ory/hydra/stargazers?style=social&color=white" alt="GitHub_Stars"/></a>  
   Cloud-native open-source OAuth2 and OpenID Connect identity infrastructure for securing worker mobile paycard and wage-access apps.
 
-- **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** <a href="https://github.com/tigerbeetle/tigerbeetle/stargazers"><img src="https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white" alt="GitHub stars"/></a>  
+- **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** <a href="https://github.com/tigerbeetle/tigerbeetle/stargazers"><img src="https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white" alt="GitHub_Stars"/></a>  
   Mission-critical, distributed financial accounting database engineered in Zig for ultra-high-throughput, strictly serializable double-entry debit/credit transfers, accrued wage holds, and paycard balances.
 
-- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** <a href="https://github.com/open-policy-agent/opa/stargazers"><img src="https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** <a href="https://github.com/open-policy-agent/opa/stargazers"><img src="https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white" alt="GitHub_Stars"/></a>  
   CNCF declarative policy-as-code engine used to enforce dynamic wage-access guardrails (e.g., max 50% accrued net-wage cap, minimum tenure, cooling-off periods, and velocity limits).
 
-- **[OpenBao](https://github.com/openbao/openbao)** <a href="https://github.com/openbao/openbao/stargazers"><img src="https://img.shields.io/github/stars/openbao/openbao?style=social&color=white" alt="GitHub stars"/></a>  
+- **[OpenBao](https://github.com/openbao/openbao)** <a href="https://github.com/openbao/openbao/stargazers"><img src="https://img.shields.io/github/stars/openbao/openbao?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source secrets management and encryption engine used to tokenize sensitive bank routing numbers, paycard PAN/CVV numbers, and bank SFTP/HSM keys.
 
-- **[Frappe HRMS](https://github.com/frappe/hrms)** <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Frappe HRMS](https://github.com/frappe/hrms)** <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="GitHub_Stars"/></a>  
   Full-featured open-source HR and payroll management suite supporting salary structures, tax/deduction rules, attendance-linked wage calculations, and bank disbursement exports.
 
-- **[Kill Bill](https://github.com/killbill/killbill)** <a href="https://github.com/killbill/killbill/stargazers"><img src="https://img.shields.io/github/stars/killbill/killbill?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Kill Bill](https://github.com/killbill/killbill)** <a href="https://github.com/killbill/killbill/stargazers"><img src="https://img.shields.io/github/stars/killbill/killbill?style=social&color=white" alt="GitHub_Stars"/></a>  
   Battle-tested open-source billing and payments platform supporting automated payment runs, account credits, and plugin-based bank/card processor connectors.
 
-- **[Kimai](https://github.com/kimai/kimai)** <a href="https://github.com/kimai/kimai/stargazers"><img src="https://img.shields.io/github/stars/kimai/kimai?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Kimai](https://github.com/kimai/kimai)** <a href="https://github.com/kimai/kimai/stargazers"><img src="https://img.shields.io/github/stars/kimai/kimai?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source time-tracking application for hourly shift logging, timesheet approvals, and wage-accrual data feeds into EWA and payroll engines.
 
-- **[hledger](https://github.com/simonmichael/hledger)** <a href="https://github.com/simonmichael/hledger/stargazers"><img src="https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white" alt="GitHub stars"/></a>  
+- **[hledger](https://github.com/simonmichael/hledger)** <a href="https://github.com/simonmichael/hledger/stargazers"><img src="https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white" alt="GitHub_Stars"/></a>  
   Plain-text double-entry accounting tool ideal for prototyping and auditing wage advance-to-payroll settlement journal entries.
 
-- **[Apache Fineract](https://github.com/apache/fineract)** <a href="https://github.com/apache/fineract/stargazers"><img src="https://img.shields.io/github/stars/apache/fineract?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Apache Fineract](https://github.com/apache/fineract)** <a href="https://github.com/apache/fineract/stargazers"><img src="https://img.shields.io/github/stars/apache/fineract?style=social&color=white" alt="GitHub_Stars"/></a>  
   Enterprise-grade open-source core banking platform supporting deposit accounts, reloadable worker wallets/paycards, automated batch disbursements, and double-entry general ledgering.
 
-- **[Horilla](https://github.com/horilla-opensource/horilla)** <a href="https://github.com/horilla-opensource/horilla/stargazers"><img src="https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Horilla](https://github.com/horilla-opensource/horilla)** <a href="https://github.com/horilla-opensource/horilla/stargazers"><img src="https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white" alt="GitHub_Stars"/></a>  
   Modern open-source HRMS and payroll software built with Django, featuring attendance tracking, leave management, and automated payslip generation.
 
-- **[Formance Ledger (Numary)](https://github.com/formancehq/ledger)** <a href="https://github.com/formancehq/ledger/stargazers"><img src="https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Formance Ledger (Numary)](https://github.com/formancehq/ledger)** <a href="https://github.com/formancehq/ledger/stargazers"><img src="https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white" alt="GitHub_Stars"/></a>  
   Programmable, open-source double-entry financial ledger and payment orchestration engine written in Go for tracking multi-currency worker wallets, wage accruals, and payroll clawbacks.
 
-- **[jPOS](https://github.com/jpos/jPOS)** <a href="https://github.com/jpos/jPOS/stargazers"><img src="https://img.shields.io/github/stars/jpos/jPOS?style=social&color=white" alt="GitHub stars"/></a>  
+- **[jPOS](https://github.com/jpos/jPOS)** <a href="https://github.com/jpos/jPOS/stargazers"><img src="https://img.shields.io/github/stars/jpos/jPOS?style=social&color=white" alt="GitHub_Stars"/></a>  
   Enterprise-grade open-source ISO-8583 financial transaction switch and card-processing framework used in paycard issuing and ATM/POS authorization routing.
 
-- **[Blnk](https://github.com/blnkfinance/blnk)** <a href="https://github.com/blnkfinance/blnk/stargazers"><img src="https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Blnk](https://github.com/blnkfinance/blnk)** <a href="https://github.com/blnkfinance/blnk/stargazers"><img src="https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source financial ledger backend built in Go providing double-entry accounting, escrow/holding balances, automated bank reconciliation, and webhook notifications for fintech apps.
 
-- **[Mojaloop](https://github.com/mojaloop/mojaloop)** <a href="https://github.com/mojaloop/mojaloop/stargazers"><img src="https://img.shields.io/github/stars/mojaloop/mojaloop?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Mojaloop](https://github.com/mojaloop/mojaloop)** <a href="https://github.com/mojaloop/mojaloop/stargazers"><img src="https://img.shields.io/github/stars/mojaloop/mojaloop?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source real-time interoperable payment switch engineered for instant push-payment clearing, settlement, and mobile wallet wage disbursements across financial institutions.
 
-- **[Mifos X (OpenMF)](https://github.com/openMF/community-app)** <a href="https://github.com/openMF/community-app/stargazers"><img src="https://img.shields.io/github/stars/openMF/community-app?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Mifos X (OpenMF)](https://github.com/openMF/community-app)** <a href="https://github.com/openMF/community-app/stargazers"><img src="https://img.shields.io/github/stars/openMF/community-app?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source digital financial services web application built on Apache Fineract for managing worker savings accounts, micro-advances, and card wallets.
 
-- **[SEPA XML Generator (`python-sepaxml`)](https://github.com/raphaelm/python-sepaxml)** <a href="https://github.com/raphaelm/python-sepaxml/stargazers"><img src="https://img.shields.io/github/stars/raphaelm/python-sepaxml?style=social&color=white" alt="GitHub stars"/></a>  
+- **[SEPA XML Generator (`python-sepaxml`)](https://github.com/raphaelm/python-sepaxml)** <a href="https://github.com/raphaelm/python-sepaxml/stargazers"><img src="https://img.shields.io/github/stars/raphaelm/python-sepaxml?style=social&color=white" alt="GitHub_Stars"/></a>  
   Lightweight open-source Python library for generating valid SEPA Credit Transfer (`pain.001.001.03`) electronic wage batch files.
 
 ---
@@ -127,7 +127,7 @@ The global **Earned Wage Access (EWA) & Electronic Wage Payments** market is est
 ## 🤝 How to Contribute
 
 1. Fork this repository.
-2. Add or update an entry in the appropriate section (keeping SaaS companies sorted by size and open-source repos sorted by GitHub stars).
+2. Add or update an entry in the appropriate section (keeping SaaS companies sorted by size and open-source repos sorted by GitHub_Stars).
 3. Open a Pull Request with a brief factual description and official links.
 
 ---
