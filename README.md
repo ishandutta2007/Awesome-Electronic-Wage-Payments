@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[ADP SmartCompliance for Wage Payments & Wisely](https://adp.com)**  
-
-  Enterprise wage payment compliance and digital disbursement suite managing direct deposit, Wisely reloadable paycards, electronic pay statements, and multi-state paycard regulatory compliance.
-
-
-
-- **[DailyPay](https://dailypay.com)**  
-
-  Enterprise on-demand pay platform integrating with employer timekeeping and payroll systems so workers can transfer accrued net wages immediately to any bank account or debit card.
-
-
-
-- **[Payactiv](https://payactiv.com)**  
-
-  Financial wellness and Earned Wage Access platform providing instant electronic wage disbursements, Visa payroll cards, bill pay, and automated payroll settlement.
-
-
-
-- **[EarnIn](https://earnin.com)**  
-
-  Mobile Earned Wage Access and cash-flow platform enabling hourly and salaried workers to access earned wages prior to scheduled paydays with real-time balance alerts.
-
-
-
-- **[Rain](https://rainus.com)**  
-
-  Employer-integrated Earned Wage Access SaaS connecting to HRIS and time-and-attendance platforms to calculate real-time accrued earnings and disburse wages on demand.
-
-
-
-- **[Branch](https://branchapp.com)**  
-
-  Workforce payments platform delivering free instant electronic wage payouts, digital wallets, physical/virtual Mastercard paycards, and automated tip disbursements.
-
-
-
-- **[Clair](https://getclair.com)**  
-
-  Embedded Earned Wage Access API and digital banking infrastructure enabling payroll, HR, and shift-scheduling apps to offer instant wage advances and Mastercard debit cards.
-
-
-
-- **[One@Work (formerly Even)](https://one.app)**  
-
-  Employer-sponsored financial wellness and on-demand pay solution offering real-time net earnings visibility, Instapay transfers, and automated savings budgeting.
-
-
-
-- **[Instant Financial](https://instant.co)**  
-
-  Electronic wage disbursement and paycard platform designed for hospitality, retail, and gig enterprises to deliver fee-free daily pay and digital tips immediately after shifts.
-
-
-
-- **[rapid! PayCard (by Green Dot)](https://rapidpaycard.com)**  
-
-  Comprehensive corporate paycard and electronic wage disbursement program offering instant payroll funding, reloadable Visa/Mastercard accounts, and paperless onboarding.
+| Product | Description | Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[ADP SmartCompliance for Wage Payments & Wisely](https://adp.com)** | Enterprise wage payment compliance and digital disbursement suite managing direct deposit, Wisely reloadable paycards, electronic pay statements, and multi-state paycard regulatory compliance. | $0 monthly maintenance fee for Wisely cardholders ($3.50 out-of-network ATM, $3.95–$5.95 cash reload); enterprise SmartCompliance requires a per-employee quote. | Free forever for Wisely cardholders ($0/mo maintenance, $0 in-network ATM withdrawals); no self-serve free trial for SmartCompliance. |
+| **[DailyPay](https://dailypay.com)** | Enterprise on-demand pay platform integrating with employer timekeeping and payroll systems so workers can transfer accrued net wages immediately to any bank account or debit card. | $0 for employers; up to $3.49 flat fee per instant transfer for employees. | Free forever for employers ($0 software/setup) and free standard ACH transfers (1–3 business days) or DailyPay Visa Prepaid Card loads for employees. |
+| **[Payactiv](https://payactiv.com)** | Financial wellness and Earned Wage Access platform providing instant electronic wage disbursements, Visa payroll cards, bill pay, and automated payroll settlement. | $0 for employers; $2.49–$3.49 per instant transfer (capped around $5–$8/mo) without qualifying direct deposit. | Free forever for employers ($0); free real-time Payactiv Visa Card transfers with $200+/pay-period direct deposit, plus free standard ACH (1–3 days). |
+| **[EarnIn](https://earnin.com)** | Mobile Earned Wage Access and cash-flow platform enabling hourly and salaried workers to access earned wages prior to scheduled paydays with real-time balance alerts. | $0 mandatory monthly fee; optional Lightning Speed instant transfers start at $3.99–$8.99/tx ($2.99 for Early Pay), plus optional voluntary tips. | Free forever with $0/mo subscription and free standard ACH (1–2 days); Cash Out capped at $150–$200/day and $1,000/pay period. |
+| **[Rain](https://rainus.com)** | Employer-integrated Earned Wage Access SaaS connecting to HRIS and time-and-attendance platforms to calculate real-time accrued earnings and disburse wages on demand. | $0 for employers; ~$3.00 per instant transfer for employees. | Free forever for employers ($0 software/setup); employees get free standard ACH transfers (1–3 days) and no-fee Rain Visa debit card payouts. |
+| **[Branch](https://branchapp.com)** | Workforce payments platform delivering free instant electronic wage payouts, digital wallets, physical/virtual Mastercard paycards, and automated tip disbursements. | $0 for employers; ~2% ($2.99–$4.99) for instant external debit card transfers; $2.00 out-of-network ATM fee. | Free forever for employers ($0) and workers ($0/mo Branch Wallet, free instant wage pushes onto Branch Wallet, free standard ACH, 8 free Allpoint ATM withdrawals/mo). |
+| **[Clair](https://getclair.com)** | Embedded Earned Wage Access API and digital banking infrastructure enabling payroll, HR, and shift-scheduling apps to offer instant wage advances and Mastercard debit cards. | $0 for employers; $4.99 per instant transfer to an external debit card or bank account. | Free forever for employers ($0) and employees using standard ACH transfers (1–3 business days) or the Clair Spending Account. |
+| **[One@Work (formerly Even)](https://one.app)** | Employer-sponsored financial wellness and on-demand pay solution offering real-time net earnings visibility, Instapay transfers, and automated savings budgeting. | $0/mo maintenance fee; $0 Instapay fee when employer-sponsored; ~1.75% ($0.25 min) for instant external debit transfers. | Free forever for eligible employees (budgeting, savings, and employer-sponsored Instapay), subject to employer plan and state limits. |
+| **[Instant Financial](https://instant.co)** | Electronic wage disbursement and paycard platform designed for hospitality, retail, and gig enterprises to deliver fee-free daily pay and digital tips immediately after shifts. | $0 for employers; ~$3.50 for fast external bank/push-to-debit transfers (within 30 min). | Free forever for employers ($0) and employees using the Instant Visa Card ($0/mo, free MoneyPass ATMs) or standard ACH (1–2 days). |
+| **[rapid! PayCard (by Green Dot)](https://rapidpaycard.com)** | Comprehensive corporate paycard and electronic wage disbursement program offering instant payroll funding, reloadable Visa/Mastercard accounts, and paperless onboarding. | $0 for employers; cardholder fees include ~$0.50/PIN purchase (or $2.99/mo unlimited), ~$1.50 out-of-network ATM/ACH, $1.00 card-to-card. | Free forever for employers ($0 setup/materials); cardholders get $0/mo maintenance, free signature POS, and 1 free over-the-counter withdrawal per pay period. |
 
 
 
